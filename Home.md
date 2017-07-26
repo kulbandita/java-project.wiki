@@ -1,7 +1,7 @@
-# 10 ประเทศที่พูดภาษาจีนมากที่สุด
+# 10 เมืองที่พูดภาษาจีนกลางมากที่สุด
 
 ````
-SELECT city.Name, countrylanguage.Percentage
+SELECT city.Name
 FROM city, countrylanguage
 WHERE city.CountryCode = countrylanguage.CountryCode
 AND countrylanguage.Language = 'Mandarin Chinese'
